@@ -181155,5 +181155,43 @@
 			"グラビティ大作戦",
 			"本音はgravity"
 		]
+	},
+	"Disney_AvengersDoomsday_2026": {
+		"assetUrl": "https://abs.twimg.com/hashflags/Disney_AvengersDoomsday_2026/Disney_AvengersDoomsday_2026.png",
+		"startingTimestampMs": 1796144400000,
+		"endingTimestampMs": 1803801540000,
+		"hashTags": [
+			"avengers",
+			"avengersdoomsday"
+		]
+	},
+	"Disney_AvengersDoomsdayV2_2026": {
+		"assetUrl": "https://abs.twimg.com/hashflags/Disney_AvengersDoomsdayV2_2026/Disney_AvengersDoomsdayV2_2026.png",
+		"startingTimestampMs": 1796144400000,
+		"endingTimestampMs": 1803887940000,
+		"hashTags": [
+			"avengersassemble"
+		]
+	},
+	"Disney_Endgame_Dec2026": {
+		"assetUrl": "https://abs.twimg.com/hashflags/Disney_Endgame_Dec2026/Disney_Endgame_Dec2026.png",
+		"startingTimestampMs": 1796144400000,
+		"endingTimestampMs": 1798790340000,
+		"hashTags": [
+			"avengersendgameencore",
+			"endgame"
+		]
+	},
+	"ZZZ_Sunbringer_2026Q4_BF-16969": {
+		"assetUrl": "https://abs.twimg.com/hashflags/ZZZ_Sunbringer_2026Q4_BF-16969/ZZZ_Sunbringer_2026Q4_BF-16969.png",
+		"startingTimestampMs": 1796137200000,
+		"endingTimestampMs": 1803913200000,
+		"hashTags": [
+			"sunbringer",
+			"zzzero",
+			"エルダ",
+			"サンブリンガー",
+			"ゼンゼロ"
+		]
 	}
 }

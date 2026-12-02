@@ -5018,7 +5018,8 @@
 	],
 	"avengers": [
 		"MarvelStudios_WhatIF_2021_CaptainAmerica_Updated",
-		"Disney_Endgame_2026"
+		"Disney_Endgame_2026",
+		"Disney_AvengersDoomsday_2026"
 	],
 	"avengersgame": [
 		"SquareEnixAvengers2020"
@@ -108766,7 +108767,8 @@
 		"BF-11461_ZenlessZoneZero_Hashmoji_after",
 		"BF-14018_ZZZ_YiXuan_2025",
 		"BF-15137_ZenlessZoneZero_hashmoji",
-		"BF-16334_ZZZ2Y_Anni_18ce55p01sc_Hashmoji_Jul26"
+		"BF-16334_ZZZ2Y_Anni_18ce55p01sc_Hashmoji_Jul26",
+		"ZZZ_Sunbringer_2026Q4_BF-16969"
 	],
 	"ゼンゼロ": [
 		"BF-11461_ZenlessZoneZero_Hashmoji_before",
@@ -108775,7 +108777,8 @@
 		"BF-12708_miHoYo_ZZZ_miyabi_Emoji_December_2024",
 		"BF-14018_ZZZ_YiXuan_2025",
 		"BF-15137_ZenlessZoneZero_hashmoji",
-		"BF-16334_ZZZ2Y_Anni_18ce55p01sc_Hashmoji_Jul26"
+		"BF-16334_ZZZ2Y_Anni_18ce55p01sc_Hashmoji_Jul26",
+		"ZZZ_Sunbringer_2026Q4_BF-16969"
 	],
 	"ゼンゼローぜ": [
 		"BF-11462_Zenless_Zone_Zero_Launch_2024_Bangboo_01"
@@ -120342,16 +120345,20 @@
 		"_BF-16580_Trickcal_1st_Anniversary_branded_emoji_"
 	],
 	"avengersassemble": [
-		"Disney_Endgame_2026"
+		"Disney_Endgame_2026",
+		"Disney_AvengersDoomsdayV2_2026"
 	],
 	"avengersdoomsday": [
-		"Disney_Endgame_2026"
+		"Disney_Endgame_2026",
+		"Disney_AvengersDoomsday_2026"
 	],
 	"avengersendgameencore": [
-		"Disney_Endgame_2026"
+		"Disney_Endgame_2026",
+		"Disney_Endgame_Dec2026"
 	],
 	"endgame": [
-		"Disney_Endgame_2026"
+		"Disney_Endgame_2026",
+		"Disney_Endgame_Dec2026"
 	],
 	"netflixkorea10th": [
 		"BF-16603_Netflix_KR_Hashmoji"
@@ -120863,5 +120870,14 @@
 	],
 	"本音はgravity": [
 		"Baidu_GravityAD2_18ce55nnrxy_Hashmoji_Set_up_BF-16977"
+	],
+	"sunbringer": [
+		"ZZZ_Sunbringer_2026Q4_BF-16969"
+	],
+	"エルダ": [
+		"ZZZ_Sunbringer_2026Q4_BF-16969"
+	],
+	"サンブリンガー": [
+		"ZZZ_Sunbringer_2026Q4_BF-16969"
 	]
 }
