@@ -181205,5 +181205,16 @@
 			"黒眼鏡専門デザインレーベル",
 			"６色の黒"
 		]
+	},
+	"BF-16948_Petit_Planet_Hashmoji_before": {
+		"assetUrl": "https://abs.twimg.com/hashflags/BF-16948_Petit_Planet_Hashmoji_before/BF-16948_Petit_Planet_Hashmoji_before.png",
+		"startingTimestampMs": 1796346000000,
+		"endingTimestampMs": 1796396340000,
+		"hashTags": [
+			"petitplanet",
+			"ptiteplanète",
+			"プチプラネット",
+			"쁘띠플래닛"
+		]
 	}
 }
