@@ -181216,5 +181216,26 @@
 			"プチプラネット",
 			"쁘띠플래닛"
 		]
+	},
+	"BF-16884_GenshinImpact_miHoYo_Anastasya122": {
+		"assetUrl": "https://abs.twimg.com/hashflags/BF-16884_GenshinImpact_miHoYo_Anastasya122/BF-16884_GenshinImpact_miHoYo_Anastasya122.png",
+		"startingTimestampMs": 1796389200000,
+		"endingTimestampMs": 1804165200000,
+		"hashTags": [
+			"anastasya",
+			"teyvatvsphanes",
+			"アナスターシャ",
+			"天理に反逆を",
+			"티바트vs파네스"
+		]
+	},
+	"BF-16948_Petit_Planet_Hashmoji_during": {
+		"assetUrl": "https://abs.twimg.com/hashflags/BF-16948_Petit_Planet_Hashmoji_during/BF-16948_Petit_Planet_Hashmoji_during.png",
+		"startingTimestampMs": 1796396400000,
+		"endingTimestampMs": 1796482740000,
+		"hashTags": [
+			"petitplanet",
+			"ptiteplanète"
+		]
 	}
 }
