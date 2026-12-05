@@ -181237,5 +181237,13 @@
 			"petitplanet",
 			"ptiteplanète"
 		]
+	},
+	"WWEWrestlepalooza2026v2": {
+		"assetUrl": "https://abs.twimg.com/hashflags/WWEWrestlepalooza2026v2/WWEWrestlepalooza2026v2.png",
+		"startingTimestampMs": 1796443200000,
+		"endingTimestampMs": 1797220740000,
+		"hashTags": [
+			"wrestlepalooza"
+		]
 	}
 }
