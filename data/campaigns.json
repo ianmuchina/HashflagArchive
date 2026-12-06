@@ -181256,5 +181256,13 @@
 			"プチプラネット",
 			"쁘띠플래닛"
 		]
+	},
+	"NFLProBowlVote2026": {
+		"assetUrl": "https://abs.twimg.com/hashflags/NFLProBowlVote2026/NFLProBowlVote2026.png",
+		"startingTimestampMs": 1796529600000,
+		"endingTimestampMs": 1798171140000,
+		"hashTags": [
+			"probowlvote"
+		]
 	}
 }
