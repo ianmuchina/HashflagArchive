@@ -181264,5 +181264,13 @@
 		"hashTags": [
 			"probowlvote"
 		]
+	},
+	"WWEWorldsCollide2026": {
+		"assetUrl": "https://abs.twimg.com/hashflags/WWEWorldsCollide2026/WWEWorldsCollide2026.png",
+		"startingTimestampMs": 1796616000000,
+		"endingTimestampMs": 1797393540000,
+		"hashTags": [
+			"worldscollide"
+		]
 	}
 }
