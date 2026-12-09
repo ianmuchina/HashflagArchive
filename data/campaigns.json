@@ -181272,5 +181272,81 @@
 		"hashTags": [
 			"worldscollide"
 		]
+	},
+	"BYUFootballCFP2026": {
+		"assetUrl": "https://abs.twimg.com/hashflags/BYUFootballCFP2026/BYUFootballCFP2026.png",
+		"startingTimestampMs": 1796788800000,
+		"endingTimestampMs": 1801195140000,
+		"hashTags": [
+			"gocougs"
+		]
+	},
+	"GeorgiaFootballCFP2026": {
+		"assetUrl": "https://abs.twimg.com/hashflags/GeorgiaFootballCFP2026/GeorgiaFootballCFP2026.png",
+		"startingTimestampMs": 1796788800000,
+		"endingTimestampMs": 1801195140000,
+		"hashTags": [
+			"godawgs"
+		]
+	},
+	"NotreDameFootballCFP2026": {
+		"assetUrl": "https://abs.twimg.com/hashflags/NotreDameFootballCFP2026/NotreDameFootballCFP2026.png",
+		"startingTimestampMs": 1796788800000,
+		"endingTimestampMs": 1801195140000,
+		"hashTags": [
+			"goirish"
+		]
+	},
+	"UtahFootballCFP2026": {
+		"assetUrl": "https://abs.twimg.com/hashflags/UtahFootballCFP2026/UtahFootballCFP2026.png",
+		"startingTimestampMs": 1796788800000,
+		"endingTimestampMs": 1801195140000,
+		"hashTags": [
+			"goutes"
+		]
+	},
+	"TennesseeFootballCFP2026": {
+		"assetUrl": "https://abs.twimg.com/hashflags/TennesseeFootballCFP2026/TennesseeFootballCFP2026.png",
+		"startingTimestampMs": 1796788800000,
+		"endingTimestampMs": 1801195140000,
+		"hashTags": [
+			"govols"
+		]
+	},
+	"IowaFootballCFP2026": {
+		"assetUrl": "https://abs.twimg.com/hashflags/IowaFootballCFP2026/IowaFootballCFP2026.png",
+		"startingTimestampMs": 1796788800000,
+		"endingTimestampMs": 1801195140000,
+		"hashTags": [
+			"hawkeyes"
+		]
+	},
+	"IndianaFootballCFP2026": {
+		"assetUrl": "https://abs.twimg.com/hashflags/IndianaFootballCFP2026/IndianaFootballCFP2026.png",
+		"startingTimestampMs": 1796788800000,
+		"endingTimestampMs": 1801195140000,
+		"hashTags": [
+			"neverdaunted"
+		]
+	},
+	"ProfessorLayton_LEVEL_5_202612_Hashmoji": {
+		"assetUrl": "https://abs.twimg.com/hashflags/ProfessorLayton_LEVEL_5_202612_Hashmoji/ProfessorLayton_LEVEL_5_202612_Hashmoji.png",
+		"startingTimestampMs": 1796828400000,
+		"endingTimestampMs": 1804863540000,
+		"hashTags": [
+			"professorlayton",
+			"professorlaytonandthenewworldofsteam",
+			"レイトン",
+			"レイトン教授",
+			"レイトン教授と蒸気の新世界"
+		]
+	},
+	"TexasTechFootballCFP2026": {
+		"assetUrl": "https://abs.twimg.com/hashflags/TexasTechFootballCFP2026/TexasTechFootballCFP2026.png",
+		"startingTimestampMs": 1796788800000,
+		"endingTimestampMs": 1801195140000,
+		"hashTags": [
+			"wreckem"
+		]
 	}
 }

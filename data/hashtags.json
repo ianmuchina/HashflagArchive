@@ -22846,7 +22846,8 @@
 		"GeorgiaFootballCFP2021",
 		"UGA_Champion_2023",
 		"GoDawgs_CFB25",
-		"GeorgiaCFBPlayoff2026v2"
+		"GeorgiaCFBPlayoff2026v2",
+		"GeorgiaFootballCFP2026"
 	],
 	"godd": [
 		"HBO_Gemstones_2021_v4",
@@ -23021,7 +23022,8 @@
 	"goirish": [
 		"NotreDameCFP2021",
 		"GoIrish_CFB25",
-		"NotreDameCFBPlayoff2026"
+		"NotreDameCFBPlayoff2026",
+		"NotreDameFootballCFP2026"
 	],
 	"goitz": [
 		"INTZ_June_2021",
@@ -111627,7 +111629,8 @@
 		"NeverDaunted_CFB25",
 		"IndianaCFBPlayoff2026",
 		"IndianaCFBPlayoff2026v2",
-		"NeverDauntedv2"
+		"NeverDauntedv2",
+		"IndianaFootballCFP2026"
 	],
 	"ponyup": [
 		"PonyUp_CFB25"
@@ -117065,7 +117068,8 @@
 		"MiamiCFBPlayoff2026v3"
 	],
 	"gocougs": [
-		"BYUCFBPlayoff2026"
+		"BYUCFBPlayoff2026",
+		"BYUFootballCFP2026"
 	],
 	"goldenglobes2026": [
 		"GoldenGlobes2026"
@@ -117087,7 +117091,8 @@
 	],
 	"wreckem": [
 		"TexasTechCFBPlayoff2026",
-		"TexasTechCFBPlayoff2026v2"
+		"TexasTechCFBPlayoff2026v2",
+		"TexasTechFootballCFP2026"
 	],
 	"uptownfootball": [
 		"TulaneCFBPlayoff2026"
@@ -120932,5 +120937,29 @@
 	],
 	"worldscollide": [
 		"WWEWorldsCollide2026"
+	],
+	"goutes": [
+		"UtahFootballCFP2026"
+	],
+	"govols": [
+		"TennesseeFootballCFP2026"
+	],
+	"hawkeyes": [
+		"IowaFootballCFP2026"
+	],
+	"professorlayton": [
+		"ProfessorLayton_LEVEL_5_202612_Hashmoji"
+	],
+	"professorlaytonandthenewworldofsteam": [
+		"ProfessorLayton_LEVEL_5_202612_Hashmoji"
+	],
+	"レイトン": [
+		"ProfessorLayton_LEVEL_5_202612_Hashmoji"
+	],
+	"レイトン教授": [
+		"ProfessorLayton_LEVEL_5_202612_Hashmoji"
+	],
+	"レイトン教授と蒸気の新世界": [
+		"ProfessorLayton_LEVEL_5_202612_Hashmoji"
 	]
 }
