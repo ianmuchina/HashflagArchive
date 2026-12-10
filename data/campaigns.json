@@ -181348,5 +181348,62 @@
 		"hashTags": [
 			"wreckem"
 		]
+	},
+	"2026DEC10_Hashmoji_JP_Test": {
+		"assetUrl": "https://abs.twimg.com/hashflags/2026DEC10_Hashmoji_JP_Test/2026DEC10_Hashmoji_JP_Test.png",
+		"startingTimestampMs": 1796874420000,
+		"endingTimestampMs": 1797206400000,
+		"hashTags": [
+			"brandedoverlay2025test"
+		]
+	},
+	"BoiseStateCFP2026": {
+		"assetUrl": "https://abs.twimg.com/hashflags/BoiseStateCFP2026/BoiseStateCFP2026.png",
+		"startingTimestampMs": 1796788800000,
+		"endingTimestampMs": 1801195140000,
+		"hashTags": [
+			"builtdifferent"
+		]
+	},
+	"CFP202627": {
+		"assetUrl": "https://abs.twimg.com/hashflags/CFP202627/CFP202627.png",
+		"startingTimestampMs": 1796788800000,
+		"endingTimestampMs": 1801367940000,
+		"hashTags": [
+			"cfp"
+		]
+	},
+	"WakeForestFootballCFP2026": {
+		"assetUrl": "https://abs.twimg.com/hashflags/WakeForestFootballCFP2026/WakeForestFootballCFP2026.png",
+		"startingTimestampMs": 1796788800000,
+		"endingTimestampMs": 1801195140000,
+		"hashTags": [
+			"godeacs"
+		]
+	},
+	"CFPNationalChampionship2026": {
+		"assetUrl": "https://abs.twimg.com/hashflags/CFPNationalChampionship2026/CFPNationalChampionship2026.png",
+		"startingTimestampMs": 1796788800000,
+		"endingTimestampMs": 1801367940000,
+		"hashTags": [
+			"nationalchampionship"
+		]
+	},
+	"Thegameawardsv4": {
+		"assetUrl": "https://abs.twimg.com/hashflags/Thegameawardsv4/Thegameawardsv4.png",
+		"startingTimestampMs": 1796774400000,
+		"endingTimestampMs": 1798704000000,
+		"hashTags": [
+			"tga26"
+		]
+	},
+	"GameAwardsCustomLike26": {
+		"assetUrl": "https://abs.twimg.com/hashflags/GameAwardsCustomLike26/GameAwardsCustomLike26.png",
+		"startingTimestampMs": 1796889600000,
+		"endingTimestampMs": 1796976000000,
+		"hashTags": [
+			"the game awards",
+			"thegameawards"
+		]
 	}
 }

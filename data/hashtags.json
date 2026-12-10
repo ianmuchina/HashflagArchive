@@ -40142,7 +40142,8 @@
 		"Final_Four_23",
 		"CFBPlayoffs_NationalChampionship_2023",
 		"CFBNatty_2025",
-		"CFBNationalChampionship2026"
+		"CFBNationalChampionship2026",
+		"CFPNationalChampionship2026"
 	],
 	"nationalcomingoutday": [
 		"NationalComingOutDay_2020"
@@ -58988,7 +58989,8 @@
 		"Truth_TheGameAwards_CustomLike",
 		"TheGameAwards2024Emoji",
 		"TheGameAwards2025V2",
-		"thegameawards2026"
+		"thegameawards2026",
+		"GameAwardsCustomLike26"
 	],
 	"thegameawards2020": [
 		"TheGameAwards2020",
@@ -117160,7 +117162,8 @@
 		"BF-14980_Pokemon_cojp_Hashmoji_Launch"
 	],
 	"the game awards": [
-		"GameAwards2025CustomLike"
+		"GameAwards2025CustomLike",
+		"GameAwardsCustomLike26"
 	],
 	"7upbybit": [
 		"BF-15094_BYBIT_7UpBybit_2025_Q4"
@@ -120790,7 +120793,8 @@
 		"BF-16784_TXT_bighit_Hashmoji_TXT_AngelBite_after"
 	],
 	"tga26": [
-		"thegameawards2026"
+		"thegameawards2026",
+		"Thegameawardsv4"
 	],
 	"11월11일": [
 		"BF-16862_playwith_pepero_Hashmoji_Part2"
@@ -120961,5 +120965,17 @@
 	],
 	"レイトン教授と蒸気の新世界": [
 		"ProfessorLayton_LEVEL_5_202612_Hashmoji"
+	],
+	"brandedoverlay2025test": [
+		"2026DEC10_Hashmoji_JP_Test"
+	],
+	"builtdifferent": [
+		"BoiseStateCFP2026"
+	],
+	"cfp": [
+		"CFP202627"
+	],
+	"godeacs": [
+		"WakeForestFootballCFP2026"
 	]
 }
