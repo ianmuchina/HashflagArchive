@@ -181445,5 +181445,13 @@
 			"曲理解度テスト",
 			"音楽で繋がるsns"
 		]
+	},
+	"Thegameawardsv3": {
+		"assetUrl": "https://abs.twimg.com/hashflags/Thegameawardsv3/Thegameawardsv3.png",
+		"startingTimestampMs": 1796976060000,
+		"endingTimestampMs": 1798704000000,
+		"hashTags": [
+			"thegameawards"
+		]
 	}
 }
