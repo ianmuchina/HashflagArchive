@@ -181405,5 +181405,45 @@
 			"the game awards",
 			"thegameawards"
 		]
+	},
+	"BF-17008_Brandemoji_Fields_Fan_18ce55xnwvd": {
+		"assetUrl": "https://abs.twimg.com/hashflags/BF-17008_Brandemoji_Fields_Fan_18ce55xnwvd/BF-17008_Brandemoji_Fields_Fan_18ce55xnwvd.png",
+		"startingTimestampMs": 1796914800000,
+		"endingTimestampMs": 1804949940000,
+		"hashTags": [
+			"eゴジラ対エヴァンゲリオンwindburst",
+			"g覚醒初号機疑似シン化形態",
+			"ゴジエヴァ",
+			"ゴジエヴァ暴風初体験",
+			"ゴジラ対エヴァンゲリオン"
+		]
+	},
+	"RingMagFuryvsJoshua2026": {
+		"assetUrl": "https://abs.twimg.com/hashflags/RingMagFuryvsJoshua2026/RingMagFuryvsJoshua2026.png",
+		"startingTimestampMs": 1796875200000,
+		"endingTimestampMs": 1797479940000,
+		"hashTags": [
+			"furyjoshua"
+		]
+	},
+	"MiamiFootballCFP2026": {
+		"assetUrl": "https://abs.twimg.com/hashflags/MiamiFootballCFP2026/MiamiFootballCFP2026.png",
+		"startingTimestampMs": 1796875200000,
+		"endingTimestampMs": 1801281540000,
+		"hashTags": [
+			"gocanes"
+		]
+	},
+	"BF-17067_Baidu_Mufre_18ce55vxayt_Hashmoji": {
+		"assetUrl": "https://abs.twimg.com/hashflags/BF-17067_Baidu_Mufre_18ce55vxayt_Hashmoji/BF-17067_Baidu_Mufre_18ce55vxayt_Hashmoji.png",
+		"startingTimestampMs": 1796914800000,
+		"endingTimestampMs": 1804690740000,
+		"hashTags": [
+			"mufre",
+			"ミューフレ",
+			"新楽曲検定",
+			"曲理解度テスト",
+			"音楽で繋がるsns"
+		]
 	}
 }
