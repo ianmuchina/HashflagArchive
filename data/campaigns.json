@@ -181453,5 +181453,13 @@
 		"hashTags": [
 			"thegameawards"
 		]
+	},
+	"WWEAAAGuerraDeTitanes2026": {
+		"assetUrl": "https://abs.twimg.com/hashflags/WWEAAAGuerraDeTitanes2026/WWEAAAGuerraDeTitanes2026.png",
+		"startingTimestampMs": 1797134400000,
+		"endingTimestampMs": 1798430340000,
+		"hashTags": [
+			"aaaguerradetitanes"
+		]
 	}
 }
