@@ -181496,5 +181496,25 @@
 			"シルパレ",
 			"실버팰리스"
 		]
+	},
+	"Amazon_PrimeVideo_2026_ARASHI_campaignHashtag": {
+		"assetUrl": "https://abs.twimg.com/hashflags/Amazon_PrimeVideo_2026_ARASHI_campaignHashtag/Amazon_PrimeVideo_2026_ARASHI_campaignHashtag.png",
+		"startingTimestampMs": 1797260400000,
+		"endingTimestampMs": 1800025140000,
+		"hashTags": [
+			"5_嵐という時間",
+			"thankyouarashi",
+			"wearearashi",
+			"ずっと5人で走ってきた",
+			"プライムでアラシゴト"
+		]
+	},
+	"SilverPalace_Hashmoji_JP_202612": {
+		"assetUrl": "https://abs.twimg.com/hashflags/SilverPalace_Hashmoji_JP_202612/SilverPalace_Hashmoji_JP_202612.png",
+		"startingTimestampMs": 1797260400000,
+		"endingTimestampMs": 1805212740000,
+		"hashTags": [
+			"白銀の城"
+		]
 	}
 }
