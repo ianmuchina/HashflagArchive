@@ -181573,5 +181573,28 @@
 			"크랙",
 			"크리스마스_크랙"
 		]
+	},
+	"BF-17041_Naver_Corporation_Hashmoji_during": {
+		"assetUrl": "https://abs.twimg.com/hashflags/BF-17041_Naver_Corporation_Hashmoji_during/BF-17041_Naver_Corporation_Hashmoji_during.png",
+		"startingTimestampMs": 1797433200000,
+		"endingTimestampMs": 1797519540000,
+		"hashTags": [
+			"ai버드",
+			"ai얼리버드",
+			"반려새입양하새요",
+			"안녕하새요"
+		]
+	},
+	"BF-17079_Webull_Hashmoji_2026Q4": {
+		"assetUrl": "https://abs.twimg.com/hashflags/BF-17079_Webull_Hashmoji_2026Q4/BF-17079_Webull_Hashmoji_2026Q4.png",
+		"startingTimestampMs": 1797405060000,
+		"endingTimestampMs": 1805155140000,
+		"hashTags": [
+			"askvega",
+			"gopremium",
+			"tradeonwebull",
+			"webullish",
+			"webullpredictions"
+		]
 	}
 }
