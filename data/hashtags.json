@@ -38770,7 +38770,8 @@
 	"moomooapp": [
 		"Moomoo_Campaign_Sept_2022",
 		"BF-16023_Hashmoji_Production_Moomoo_v2",
-		"BF-16579_0915_moomoo_Hashmoji"
+		"BF-16579_0915_moomoo_Hashmoji",
+		"BF-16579_0915_moomoo_Hashmoji_v2"
 	],
 	"moomoocashplus": [
 		"Moomoo_Campaign_Sept_2022"
@@ -118859,15 +118860,18 @@
 	],
 	"moomoo": [
 		"BF-16023_Hashmoji_Production_Moomoo_v2",
-		"BF-16579_0915_moomoo_Hashmoji"
+		"BF-16579_0915_moomoo_Hashmoji",
+		"BF-16579_0915_moomoo_Hashmoji_v2"
 	],
 	"moomooengine": [
 		"BF-16023_Hashmoji_Production_Moomoo_v2",
-		"BF-16579_0915_moomoo_Hashmoji"
+		"BF-16579_0915_moomoo_Hashmoji",
+		"BF-16579_0915_moomoo_Hashmoji_v2"
 	],
 	"moomootrade": [
 		"BF-16023_Hashmoji_Production_Moomoo_v2",
-		"BF-16579_0915_moomoo_Hashmoji"
+		"BF-16579_0915_moomoo_Hashmoji",
+		"BF-16579_0915_moomoo_Hashmoji_v2"
 	],
 	"sparklingjubiliee": [
 		"TDR_PR_June_2026_Emoji_BF-15942"
@@ -120226,7 +120230,8 @@
 		"BeabadoobeeAlbum"
 	],
 	"moomoocashtag": [
-		"BF-16579_0915_moomoo_Hashmoji"
+		"BF-16579_0915_moomoo_Hashmoji",
+		"BF-16579_0915_moomoo_Hashmoji_v2"
 	],
 	"tradingtakestwo": [
 		"BF-16397_MEXC_Hashmoji_Q2_26_v3"
@@ -121073,5 +121078,56 @@
 	],
 	"白銀の城": [
 		"SilverPalace_Hashmoji_JP_202612"
+	],
+	"도쿄첫사랑": [
+		"BF-17069_Wrtn_crack_ai_Hashmoji_Birthday_v2"
+	],
+	"드디어_소환": [
+		"BF-17069_Wrtn_crack_ai_Hashmoji_Estelle_v2"
+	],
+	"릴리_여신": [
+		"BF-17069_Wrtn_crack_ai_Hashmoji_Lily_v2"
+	],
+	"새해_크랙": [
+		"BF-17069_Wrtn_crack_ai_Hashmoji_christmas_v3"
+	],
+	"설날_크랙": [
+		"BF-17069_Wrtn_crack_ai_Hashmoji_christmas_v3"
+	],
+	"소우마": [
+		"BF-17069_Wrtn_crack_ai_Hashmoji_Birthday_v2"
+	],
+	"아스트라전기": [
+		"BF-17069_Wrtn_crack_ai_Hashmoji_Lily_v2"
+	],
+	"아카데미소환수": [
+		"BF-17069_Wrtn_crack_ai_Hashmoji_Estelle_v2"
+	],
+	"에스텔": [
+		"BF-17069_Wrtn_crack_ai_Hashmoji_Estelle_v2"
+	],
+	"여신_릴리": [
+		"BF-17069_Wrtn_crack_ai_Hashmoji_Lily_v2"
+	],
+	"잡았다_크랙": [
+		"BF-17069_Wrtn_crack_ai_Hashmoji_christmas_v3"
+	],
+	"크랙": [
+		"BF-17069_Wrtn_crack_ai_Hashmoji_christmas_v3"
+	],
+	"크랙소환수": [
+		"BF-17069_Wrtn_crack_ai_Hashmoji_Estelle_v2"
+	],
+	"크랙아스트라": [
+		"BF-17069_Wrtn_crack_ai_Hashmoji_Lily_v2"
+	],
+	"크랙탄죠비": [
+		"BF-17069_Wrtn_crack_ai_Hashmoji_Birthday_v2"
+	],
+	"크리스마스_크랙": [
+		"BF-17069_Wrtn_crack_ai_Hashmoji_christmas_v3"
+	],
+	"탄죠비": [
+		"BF-17069_Wrtn_crack_ai_Hashmoji_Birthday_v2"
 	]
 }

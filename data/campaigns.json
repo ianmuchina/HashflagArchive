@@ -181516,5 +181516,62 @@
 		"hashTags": [
 			"白銀の城"
 		]
+	},
+	"BF-16579_0915_moomoo_Hashmoji_v2": {
+		"assetUrl": "https://abs.twimg.com/hashflags/BF-16579_0915_moomoo_Hashmoji_v2/BF-16579_0915_moomoo_Hashmoji_v2.png",
+		"startingTimestampMs": 1797346800000,
+		"endingTimestampMs": 1798469940000,
+		"hashTags": [
+			"moomoo",
+			"moomooapp",
+			"moomoocashtag",
+			"moomooengine",
+			"moomootrade"
+		]
+	},
+	"BF-17069_Wrtn_crack_ai_Hashmoji_Birthday_v2": {
+		"assetUrl": "https://abs.twimg.com/hashflags/BF-17069_Wrtn_crack_ai_Hashmoji_Birthday_v2/BF-17069_Wrtn_crack_ai_Hashmoji_Birthday_v2.png",
+		"startingTimestampMs": 1797346860000,
+		"endingTimestampMs": 1805381940000,
+		"hashTags": [
+			"도쿄첫사랑",
+			"소우마",
+			"크랙탄죠비",
+			"탄죠비"
+		]
+	},
+	"BF-17069_Wrtn_crack_ai_Hashmoji_Estelle_v2": {
+		"assetUrl": "https://abs.twimg.com/hashflags/BF-17069_Wrtn_crack_ai_Hashmoji_Estelle_v2/BF-17069_Wrtn_crack_ai_Hashmoji_Estelle_v2.png",
+		"startingTimestampMs": 1797346860000,
+		"endingTimestampMs": 1805381940000,
+		"hashTags": [
+			"드디어_소환",
+			"아카데미소환수",
+			"에스텔",
+			"크랙소환수"
+		]
+	},
+	"BF-17069_Wrtn_crack_ai_Hashmoji_Lily_v2": {
+		"assetUrl": "https://abs.twimg.com/hashflags/BF-17069_Wrtn_crack_ai_Hashmoji_Lily_v2/BF-17069_Wrtn_crack_ai_Hashmoji_Lily_v2.png",
+		"startingTimestampMs": 1797346860000,
+		"endingTimestampMs": 1805381940000,
+		"hashTags": [
+			"릴리_여신",
+			"아스트라전기",
+			"여신_릴리",
+			"크랙아스트라"
+		]
+	},
+	"BF-17069_Wrtn_crack_ai_Hashmoji_christmas_v3": {
+		"assetUrl": "https://abs.twimg.com/hashflags/BF-17069_Wrtn_crack_ai_Hashmoji_christmas_v3/BF-17069_Wrtn_crack_ai_Hashmoji_christmas_v3.png",
+		"startingTimestampMs": 1797346860000,
+		"endingTimestampMs": 1798383540000,
+		"hashTags": [
+			"새해_크랙",
+			"설날_크랙",
+			"잡았다_크랙",
+			"크랙",
+			"크리스마스_크랙"
+		]
 	}
 }
