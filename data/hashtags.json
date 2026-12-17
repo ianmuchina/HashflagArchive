@@ -65742,7 +65742,8 @@
 		"BTS_Webtoon_Global_BTSWEB_2022"
 	],
 	"webull": [
-		"WeBull_May_2021_v2"
+		"WeBull_May_2021_v2",
+		"BF-17079_Webull_Hashmoji_2026Q4_v2"
 	],
 	"webull7": [
 		"WeBull_May_2021_v2"
@@ -121144,13 +121145,16 @@
 		"BF-17079_Webull_Hashmoji_2026Q4"
 	],
 	"tradeonwebull": [
-		"BF-17079_Webull_Hashmoji_2026Q4"
+		"BF-17079_Webull_Hashmoji_2026Q4",
+		"BF-17079_Webull_Hashmoji_2026Q4_v2"
 	],
 	"webullish": [
-		"BF-17079_Webull_Hashmoji_2026Q4"
+		"BF-17079_Webull_Hashmoji_2026Q4",
+		"BF-17079_Webull_Hashmoji_2026Q4_v2"
 	],
 	"webullpredictions": [
-		"BF-17079_Webull_Hashmoji_2026Q4"
+		"BF-17079_Webull_Hashmoji_2026Q4",
+		"BF-17079_Webull_Hashmoji_2026Q4_v2"
 	],
 	"반려새입양하새요": [
 		"BF-17041_Naver_Corporation_Hashmoji_during"
@@ -121163,5 +121167,8 @@
 	],
 	"river": [
 		"Trofeo_de_Campeones2026"
+	],
+	"webullpremium": [
+		"BF-17079_Webull_Hashmoji_2026Q4_v2"
 	]
 }
