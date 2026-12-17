@@ -61736,7 +61736,8 @@
 	],
 	"trofeodecampeones": [
 		"La_Liga_finale_2021",
-		"Trofeo_de_Campeones_Oct_2022"
+		"Trofeo_de_Campeones_Oct_2022",
+		"Trofeo_de_Campeones2026"
 	],
 	"trofeubigoday": [
 		"GilleteBigoday_2020"
@@ -121156,5 +121157,11 @@
 	],
 	"안녕하새요": [
 		"BF-17041_Naver_Corporation_Hashmoji_during"
+	],
+	"belgrano": [
+		"Trofeo_de_Campeones2026"
+	],
+	"river": [
+		"Trofeo_de_Campeones2026"
 	]
 }

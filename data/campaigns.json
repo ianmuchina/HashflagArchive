@@ -181596,5 +181596,15 @@
 			"webullish",
 			"webullpredictions"
 		]
+	},
+	"Trofeo_de_Campeones2026": {
+		"assetUrl": "https://abs.twimg.com/hashflags/Trofeo_de_Campeones2026/Trofeo_de_Campeones2026.png",
+		"startingTimestampMs": 1797408000000,
+		"endingTimestampMs": 1797948000000,
+		"hashTags": [
+			"belgrano",
+			"river",
+			"trofeodecampeones"
+		]
 	}
 }
