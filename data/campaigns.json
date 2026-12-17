@@ -181618,5 +181618,64 @@
 			"webullpredictions",
 			"webullpremium"
 		]
+	},
+	"BF-17041_Naver_Corporation_Hashmoji_after": {
+		"assetUrl": "https://abs.twimg.com/hashflags/BF-17041_Naver_Corporation_Hashmoji_after/BF-17041_Naver_Corporation_Hashmoji_after.png",
+		"startingTimestampMs": 1797519600000,
+		"endingTimestampMs": 1800111540000,
+		"hashTags": [
+			"ai버드",
+			"ai얼리버드",
+			"반려새입양하새요",
+			"버드ai",
+			"안녕하새요"
+		]
+	},
+	"BF-17031_Branded_Hashmoji_kyarapu_christmas": {
+		"assetUrl": "https://abs.twimg.com/hashflags/BF-17031_Branded_Hashmoji_kyarapu_christmas/BF-17031_Branded_Hashmoji_kyarapu_christmas.png",
+		"startingTimestampMs": 1797519600000,
+		"endingTimestampMs": 1798210740000,
+		"hashTags": [
+			"キャラぷ",
+			"キャラぷで年越し",
+			"キャラぷみっけ",
+			"今年もキャラぷ",
+			"本命キャラぷ"
+		]
+	},
+	"BF-17031_Branded_Hashmoji_blood": {
+		"assetUrl": "https://abs.twimg.com/hashflags/BF-17031_Branded_Hashmoji_blood/BF-17031_Branded_Hashmoji_blood.png",
+		"startingTimestampMs": 1797519600000,
+		"endingTimestampMs": 1805554740000,
+		"hashTags": [
+			"キャラぷでblood",
+			"シェイド",
+			"チカ",
+			"ブラッド",
+			"夜凪千歌"
+		]
+	},
+	"BF-17031_Branded_Hashmoji_meichan": {
+		"assetUrl": "https://abs.twimg.com/hashflags/BF-17031_Branded_Hashmoji_meichan/BF-17031_Branded_Hashmoji_meichan.png",
+		"startingTimestampMs": 1797519600000,
+		"endingTimestampMs": 1805554740000,
+		"hashTags": [
+			"キャラぷでめいちゃん",
+			"デカめいちゃん",
+			"ネッ友のめいちゃん",
+			"長谷川鳴"
+		]
+	},
+	"BF-17031_Branded_Hashmoji_inougakuen": {
+		"assetUrl": "https://abs.twimg.com/hashflags/BF-17031_Branded_Hashmoji_inougakuen/BF-17031_Branded_Hashmoji_inougakuen.png",
+		"startingTimestampMs": 1797519600000,
+		"endingTimestampMs": 1805554740000,
+		"hashTags": [
+			"キャラぷで異能学園",
+			"君の能力は",
+			"式神花音",
+			"異能学園",
+			"花音"
+		]
 	}
 }

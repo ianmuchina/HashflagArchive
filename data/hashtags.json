@@ -121133,10 +121133,12 @@
 		"BF-17069_Wrtn_crack_ai_Hashmoji_Birthday_v2"
 	],
 	"ai버드": [
-		"BF-17041_Naver_Corporation_Hashmoji_during"
+		"BF-17041_Naver_Corporation_Hashmoji_during",
+		"BF-17041_Naver_Corporation_Hashmoji_after"
 	],
 	"ai얼리버드": [
-		"BF-17041_Naver_Corporation_Hashmoji_during"
+		"BF-17041_Naver_Corporation_Hashmoji_during",
+		"BF-17041_Naver_Corporation_Hashmoji_after"
 	],
 	"askvega": [
 		"BF-17079_Webull_Hashmoji_2026Q4"
@@ -121157,10 +121159,12 @@
 		"BF-17079_Webull_Hashmoji_2026Q4_v2"
 	],
 	"반려새입양하새요": [
-		"BF-17041_Naver_Corporation_Hashmoji_during"
+		"BF-17041_Naver_Corporation_Hashmoji_during",
+		"BF-17041_Naver_Corporation_Hashmoji_after"
 	],
 	"안녕하새요": [
-		"BF-17041_Naver_Corporation_Hashmoji_during"
+		"BF-17041_Naver_Corporation_Hashmoji_during",
+		"BF-17041_Naver_Corporation_Hashmoji_after"
 	],
 	"belgrano": [
 		"Trofeo_de_Campeones2026"
@@ -121170,5 +121174,65 @@
 	],
 	"webullpremium": [
 		"BF-17079_Webull_Hashmoji_2026Q4_v2"
+	],
+	"キャラぷ": [
+		"BF-17031_Branded_Hashmoji_kyarapu_christmas"
+	],
+	"キャラぷでblood": [
+		"BF-17031_Branded_Hashmoji_blood"
+	],
+	"キャラぷでめいちゃん": [
+		"BF-17031_Branded_Hashmoji_meichan"
+	],
+	"キャラぷで年越し": [
+		"BF-17031_Branded_Hashmoji_kyarapu_christmas"
+	],
+	"キャラぷで異能学園": [
+		"BF-17031_Branded_Hashmoji_inougakuen"
+	],
+	"キャラぷみっけ": [
+		"BF-17031_Branded_Hashmoji_kyarapu_christmas"
+	],
+	"シェイド": [
+		"BF-17031_Branded_Hashmoji_blood"
+	],
+	"チカ": [
+		"BF-17031_Branded_Hashmoji_blood"
+	],
+	"デカめいちゃん": [
+		"BF-17031_Branded_Hashmoji_meichan"
+	],
+	"ネッ友のめいちゃん": [
+		"BF-17031_Branded_Hashmoji_meichan"
+	],
+	"ブラッド": [
+		"BF-17031_Branded_Hashmoji_blood"
+	],
+	"今年もキャラぷ": [
+		"BF-17031_Branded_Hashmoji_kyarapu_christmas"
+	],
+	"君の能力は": [
+		"BF-17031_Branded_Hashmoji_inougakuen"
+	],
+	"夜凪千歌": [
+		"BF-17031_Branded_Hashmoji_blood"
+	],
+	"式神花音": [
+		"BF-17031_Branded_Hashmoji_inougakuen"
+	],
+	"本命キャラぷ": [
+		"BF-17031_Branded_Hashmoji_kyarapu_christmas"
+	],
+	"異能学園": [
+		"BF-17031_Branded_Hashmoji_inougakuen"
+	],
+	"花音": [
+		"BF-17031_Branded_Hashmoji_inougakuen"
+	],
+	"長谷川鳴": [
+		"BF-17031_Branded_Hashmoji_meichan"
+	],
+	"버드ai": [
+		"BF-17041_Naver_Corporation_Hashmoji_after"
 	]
 }
