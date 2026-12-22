@@ -119881,10 +119881,12 @@
 		"BF-16444_26Q3_NCT127_Hashmoji_after_v2"
 	],
 	"cfc": [
-		"PLHashmojisChelsea2026"
+		"PLHashmojisChelsea2026",
+		"PLHashmojisChelsea2026v2"
 	],
 	"chelseafc": [
-		"PLHashmojisChelsea2026"
+		"PLHashmojisChelsea2026",
+		"PLHashmojisChelsea2026v2"
 	],
 	"mancity": [
 		"PLHashmojisManchesterCity2026"
@@ -119996,7 +119998,8 @@
 		"BF-16481_Bitget_Hashmoji_2026_Q3_v2"
 	],
 	"올리브영": [
-		"BF-16521_CJOliveyoung_Hashmoji"
+		"BF-16521_CJOliveyoung_Hashmoji",
+		"BF-17083_Oliveyoung_Harrypotter_before_v2"
 	],
 	"올리브영x산리오": [
 		"BF-16521_CJOliveyoung_Hashmoji"
@@ -121258,5 +121261,23 @@
 	],
 	"ルシェル": [
 		"BF-17127_KuroWutheringWaves_WW_JP_Official_18ce55in4gg_2026Hashmoji"
+	],
+	"brentfordfc": [
+		"PLHashmojisBrentford2026"
+	],
+	"oliveyoung": [
+		"BF-17083_Oliveyoung_Harrypotter_before_v2"
+	],
+	"thebees": [
+		"PLHashmojisBrentford2026"
+	],
+	"올영": [
+		"BF-17083_Oliveyoung_Harrypotter_before_v2"
+	],
+	"해리포터x올리브영": [
+		"BF-17083_Oliveyoung_Harrypotter_before_v2"
+	],
+	"해리포터콜라보": [
+		"BF-17083_Oliveyoung_Harrypotter_before_v2"
 	]
 }
