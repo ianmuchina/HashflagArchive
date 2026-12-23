@@ -10962,7 +10962,8 @@
 	],
 	"christmas": [
 		"Christmas_2020",
-		"HolidayCustomLike2024_Holidays"
+		"HolidayCustomLike2024_Holidays",
+		"HolidaysCustomLikeAnimation2026"
 	],
 	"christmaschronicles": [
 		"Netflix_ChristmasChronicles_2020"
@@ -40083,7 +40084,8 @@
 		"Paralympics_Sports_2021_ParaSwimming"
 	],
 	"natal": [
-		"Christmas_2020"
+		"Christmas_2020",
+		"HolidaysCustomLikeAnimation2026"
 	],
 	"natalbauducco": [
 		"Bauducco_2020"
@@ -40220,7 +40222,8 @@
 		"2022_FIFA_WorldCup_Korea_Portugal"
 	],
 	"navidad": [
-		"Christmas_2020"
+		"Christmas_2020",
+		"HolidaysCustomLikeAnimation2026"
 	],
 	"navidadamazon": [
 		"Amazon_MX_Deals_ShoppingSeason_2020",
@@ -41842,7 +41845,8 @@
 		"TacomaFD_Sept_2021"
 	],
 	"noël": [
-		"Christmas_2020"
+		"Christmas_2020",
+		"HolidaysCustomLikeAnimation2026"
 	],
 	"npcgeo": [
 		"Paralympics_2021_GEO",
@@ -76712,7 +76716,8 @@
 	],
 	"クリスマス": [
 		"Christmas_2020",
-		"HolidayCustomLike2024_Holidays"
+		"HolidayCustomLike2024_Holidays",
+		"HolidaysCustomLikeAnimation2026"
 	],
 	"クリスマスケンタッキーにしない": [
 		"KFCJapan_XmasBox_2021_v2",
@@ -81652,7 +81657,8 @@
 		"StPatricksDay_2021"
 	],
 	"圣诞节": [
-		"Christmas_2020"
+		"Christmas_2020",
+		"HolidaysCustomLikeAnimation2026"
 	],
 	"圣诞节快乐": [
 		"Christmas_2020"
@@ -83673,7 +83679,8 @@
 		"HappyHolidays_Dec_2020"
 	],
 	"聖誕節": [
-		"Christmas_2020"
+		"Christmas_2020",
+		"HolidaysCustomLikeAnimation2026"
 	],
 	"聖誕節快樂": [
 		"Christmas_2020"
@@ -87376,7 +87383,8 @@
 		"DisneyCruella_April_2021"
 	],
 	"크리스마스": [
-		"Christmas_2020"
+		"Christmas_2020",
+		"HolidaysCustomLikeAnimation2026"
 	],
 	"크리켓": [
 		"DisneyPlus_Pinocchio_Jiminy_2022"
@@ -121279,5 +121287,8 @@
 	],
 	"해리포터콜라보": [
 		"BF-17083_Oliveyoung_Harrypotter_before_v2"
+	],
+	"holidays": [
+		"HolidaysCustomLikeAnimation2026"
 	]
 }
