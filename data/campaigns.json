@@ -181747,5 +181747,37 @@
 			"聖誕節",
 			"크리스마스"
 		]
+	},
+	"BF-17144_Hashmoji_ABEMA18ce549twrx_20261226-20270131_RIZIN": {
+		"assetUrl": "https://abs.twimg.com/hashflags/BF-17144_Hashmoji_ABEMA18ce549twrx_20261226-20270131_RIZIN/BF-17144_Hashmoji_ABEMA18ce549twrx_20261226-20270131_RIZIN.png",
+		"startingTimestampMs": 1798210800000,
+		"endingTimestampMs": 1801407540000,
+		"hashTags": [
+			"rizin",
+			"アベマでrizin",
+			"アベマでrizin大晦日",
+			"アベマで超rizin",
+			"超rizin6"
+		]
+	},
+	"Hashmoji_mechacomic_2026Dec": {
+		"assetUrl": "https://abs.twimg.com/hashflags/Hashmoji_mechacomic_2026Dec/Hashmoji_mechacomic_2026Dec.png",
+		"startingTimestampMs": 1798210800000,
+		"endingTimestampMs": 1806073140000,
+		"hashTags": [
+			"めちゃコミめちゃオトク"
+		]
+	},
+	"BF-17031_Branded_Hashmoji_kyarapu_newyear": {
+		"assetUrl": "https://abs.twimg.com/hashflags/BF-17031_Branded_Hashmoji_kyarapu_newyear/BF-17031_Branded_Hashmoji_kyarapu_newyear.png",
+		"startingTimestampMs": 1798210800000,
+		"endingTimestampMs": 1800889140000,
+		"hashTags": [
+			"キャラぷ",
+			"キャラぷで年越し",
+			"キャラぷみっけ",
+			"今年もキャラぷ",
+			"本命キャラぷ"
+		]
 	}
 }

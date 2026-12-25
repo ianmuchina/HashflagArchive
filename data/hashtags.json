@@ -105524,7 +105524,8 @@
 		"BF-12792_ABEMA_18ce549twrx_Hashmoji_20241221-20250321_RIZIN",
 		"BF-13720_ABEMA_RIZIN_Hashmoji2025",
 		"BF-15131_ABEMA_18ce549twrx_Hashmoji_RIZIN",
-		"BF-16374_ABEMA_18ce549twrx__Hashmoji_202600811_20261108_RIZIN"
+		"BF-16374_ABEMA_18ce549twrx__Hashmoji_202600811_20261108_RIZIN",
+		"BF-17144_Hashmoji_ABEMA18ce549twrx_20261226-20270131_RIZIN"
 	],
 	"rizin45": [
 		"BF-9893_ABEMA_Hashmoji_20231217-20240316",
@@ -105537,13 +105538,15 @@
 		"BF-13720_ABEMA_RIZIN_Hashmoji2025",
 		"BF-14296_ABEMA_18ce549twrx_Hashmoji_RIZIN",
 		"BF-15131_ABEMA_18ce549twrx_Hashmoji_RIZIN",
-		"BF-16374_ABEMA_18ce549twrx__Hashmoji_202600811_20261108_RIZIN"
+		"BF-16374_ABEMA_18ce549twrx__Hashmoji_202600811_20261108_RIZIN",
+		"BF-17144_Hashmoji_ABEMA18ce549twrx_20261226-20270131_RIZIN"
 	],
 	"アベマでrizin大晦日": [
 		"BF-9893_ABEMA_Hashmoji_20231217-20240316",
 		"BF-9893_ABEMA_Hashmoji_1217-0316",
 		"BF-12792_ABEMA_18ce549twrx_Hashmoji_20241221-20250321_RIZIN",
-		"BF-15131_ABEMA_18ce549twrx_Hashmoji_RIZIN"
+		"BF-15131_ABEMA_18ce549twrx_Hashmoji_RIZIN",
+		"BF-17144_Hashmoji_ABEMA18ce549twrx_20261226-20270131_RIZIN"
 	],
 	"de_fi": [
 		"DeFi_2023_Q4"
@@ -115595,7 +115598,8 @@
 	],
 	"アベマで超rizin": [
 		"BF-14296_ABEMA_18ce549twrx_Hashmoji_RIZIN",
-		"BF-16374_ABEMA_18ce549twrx__Hashmoji_202600811_20261108_RIZIN"
+		"BF-16374_ABEMA_18ce549twrx__Hashmoji_202600811_20261108_RIZIN",
+		"BF-17144_Hashmoji_ABEMA18ce549twrx_20261226-20270131_RIZIN"
 	],
 	"伊之助と全集中": [
 		"BF-14230_kimetsu_off_Hashmoji_Portal_10"
@@ -121190,7 +121194,8 @@
 		"BF-17079_Webull_Hashmoji_2026Q4_v2"
 	],
 	"キャラぷ": [
-		"BF-17031_Branded_Hashmoji_kyarapu_christmas"
+		"BF-17031_Branded_Hashmoji_kyarapu_christmas",
+		"BF-17031_Branded_Hashmoji_kyarapu_newyear"
 	],
 	"キャラぷでblood": [
 		"BF-17031_Branded_Hashmoji_blood"
@@ -121199,13 +121204,15 @@
 		"BF-17031_Branded_Hashmoji_meichan"
 	],
 	"キャラぷで年越し": [
-		"BF-17031_Branded_Hashmoji_kyarapu_christmas"
+		"BF-17031_Branded_Hashmoji_kyarapu_christmas",
+		"BF-17031_Branded_Hashmoji_kyarapu_newyear"
 	],
 	"キャラぷで異能学園": [
 		"BF-17031_Branded_Hashmoji_inougakuen"
 	],
 	"キャラぷみっけ": [
-		"BF-17031_Branded_Hashmoji_kyarapu_christmas"
+		"BF-17031_Branded_Hashmoji_kyarapu_christmas",
+		"BF-17031_Branded_Hashmoji_kyarapu_newyear"
 	],
 	"シェイド": [
 		"BF-17031_Branded_Hashmoji_blood"
@@ -121223,7 +121230,8 @@
 		"BF-17031_Branded_Hashmoji_blood"
 	],
 	"今年もキャラぷ": [
-		"BF-17031_Branded_Hashmoji_kyarapu_christmas"
+		"BF-17031_Branded_Hashmoji_kyarapu_christmas",
+		"BF-17031_Branded_Hashmoji_kyarapu_newyear"
 	],
 	"君の能力は": [
 		"BF-17031_Branded_Hashmoji_inougakuen"
@@ -121235,7 +121243,8 @@
 		"BF-17031_Branded_Hashmoji_inougakuen"
 	],
 	"本命キャラぷ": [
-		"BF-17031_Branded_Hashmoji_kyarapu_christmas"
+		"BF-17031_Branded_Hashmoji_kyarapu_christmas",
+		"BF-17031_Branded_Hashmoji_kyarapu_newyear"
 	],
 	"異能学園": [
 		"BF-17031_Branded_Hashmoji_inougakuen"
@@ -121290,5 +121299,11 @@
 	],
 	"holidays": [
 		"HolidaysCustomLikeAnimation2026"
+	],
+	"めちゃコミめちゃオトク": [
+		"Hashmoji_mechacomic_2026Dec"
+	],
+	"超rizin6": [
+		"BF-17144_Hashmoji_ABEMA18ce549twrx_20261226-20270131_RIZIN"
 	]
 }
