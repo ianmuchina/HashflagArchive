@@ -181779,5 +181779,21 @@
 			"今年もキャラぷ",
 			"本命キャラぷ"
 		]
+	},
+	"ProBowl": {
+		"assetUrl": "https://abs.twimg.com/hashflags/ProBowl/ProBowl.png",
+		"startingTimestampMs": 1798257600000,
+		"endingTimestampMs": 1799294340000,
+		"hashTags": [
+			"probowl"
+		]
+	},
+	"NFLWPMOY2026": {
+		"assetUrl": "https://abs.twimg.com/hashflags/NFLWPMOY2026/NFLWPMOY2026.png",
+		"startingTimestampMs": 1798257600000,
+		"endingTimestampMs": 1802491140000,
+		"hashTags": [
+			"wpmoy"
+		]
 	}
 }
