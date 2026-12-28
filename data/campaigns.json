@@ -181807,5 +181807,29 @@
 			"크랙",
 			"크리스마스_크랙"
 		]
+	},
+	"BF-17145_monst_mixi_2027Q1_part1": {
+		"assetUrl": "https://abs.twimg.com/hashflags/BF-17145_monst_mixi_2027Q1_part1/BF-17145_monst_mixi_2027Q1_part1.png",
+		"startingTimestampMs": 1798452000000,
+		"endingTimestampMs": 1799333940000,
+		"hashTags": [
+			"サーティーンと初デート",
+			"モンスト",
+			"モンストサーティーン",
+			"モンスト超獣神祭サーティーン",
+			"新春超獣神祭2027"
+		]
+	},
+	"BF-17145_monst_mixi_2027Q1_parrt2": {
+		"assetUrl": "https://abs.twimg.com/hashflags/BF-17145_monst_mixi_2027Q1_parrt2/BF-17145_monst_mixi_2027Q1_parrt2.png",
+		"startingTimestampMs": 1798452000000,
+		"endingTimestampMs": 1806418740000,
+		"hashTags": [
+			"サーティーン超談義祭",
+			"メラデス",
+			"モンストアニメ",
+			"今年の抱負ステッカー",
+			"年末年始はモンストポイントミッション"
+		]
 	}
 }
