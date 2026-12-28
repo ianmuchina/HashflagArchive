@@ -181831,5 +181831,29 @@
 			"今年の抱負ステッカー",
 			"年末年始はモンストポイントミッション"
 		]
+	},
+	"BF-17080_1228_moomoo_Hashmoji_v2": {
+		"assetUrl": "https://abs.twimg.com/hashflags/BF-17080_1228_moomoo_Hashmoji_v2/BF-17080_1228_moomoo_Hashmoji_v2.png",
+		"startingTimestampMs": 1798470000000,
+		"endingTimestampMs": 1806245940000,
+		"hashTags": [
+			"moomoo",
+			"moomooapp",
+			"moomoooptions",
+			"moomootrade",
+			"smarteryourmoney"
+		]
+	},
+	"BF-17049_Bandai_Namco_Filmworks_SEED_HDRP_Hashmoji": {
+		"assetUrl": "https://abs.twimg.com/hashflags/BF-17049_Bandai_Namco_Filmworks_SEED_HDRP_Hashmoji/BF-17049_Bandai_Namco_Filmworks_SEED_HDRP_Hashmoji.png",
+		"startingTimestampMs": 1798470000000,
+		"endingTimestampMs": 1806505140000,
+		"hashTags": [
+			"seedfreedom",
+			"seedfreedomzero",
+			"seedの映画に行こう",
+			"ガンダムseed",
+			"ガンダムseed感想"
+		]
 	}
 }

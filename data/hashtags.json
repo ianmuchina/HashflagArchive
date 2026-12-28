@@ -38772,7 +38772,8 @@
 		"Moomoo_Campaign_Sept_2022",
 		"BF-16023_Hashmoji_Production_Moomoo_v2",
 		"BF-16579_0915_moomoo_Hashmoji",
-		"BF-16579_0915_moomoo_Hashmoji_v2"
+		"BF-16579_0915_moomoo_Hashmoji_v2",
+		"BF-17080_1228_moomoo_Hashmoji_v2"
 	],
 	"moomoocashplus": [
 		"Moomoo_Campaign_Sept_2022"
@@ -118881,7 +118882,8 @@
 	"moomoo": [
 		"BF-16023_Hashmoji_Production_Moomoo_v2",
 		"BF-16579_0915_moomoo_Hashmoji",
-		"BF-16579_0915_moomoo_Hashmoji_v2"
+		"BF-16579_0915_moomoo_Hashmoji_v2",
+		"BF-17080_1228_moomoo_Hashmoji_v2"
 	],
 	"moomooengine": [
 		"BF-16023_Hashmoji_Production_Moomoo_v2",
@@ -118891,7 +118893,8 @@
 	"moomootrade": [
 		"BF-16023_Hashmoji_Production_Moomoo_v2",
 		"BF-16579_0915_moomoo_Hashmoji",
-		"BF-16579_0915_moomoo_Hashmoji_v2"
+		"BF-16579_0915_moomoo_Hashmoji_v2",
+		"BF-17080_1228_moomoo_Hashmoji_v2"
 	],
 	"sparklingjubiliee": [
 		"TDR_PR_June_2026_Emoji_BF-15942"
@@ -121340,5 +121343,26 @@
 	],
 	"新春超獣神祭2027": [
 		"BF-17145_monst_mixi_2027Q1_part1"
+	],
+	"moomoooptions": [
+		"BF-17080_1228_moomoo_Hashmoji_v2"
+	],
+	"seedfreedom": [
+		"BF-17049_Bandai_Namco_Filmworks_SEED_HDRP_Hashmoji"
+	],
+	"seedfreedomzero": [
+		"BF-17049_Bandai_Namco_Filmworks_SEED_HDRP_Hashmoji"
+	],
+	"seedの映画に行こう": [
+		"BF-17049_Bandai_Namco_Filmworks_SEED_HDRP_Hashmoji"
+	],
+	"smarteryourmoney": [
+		"BF-17080_1228_moomoo_Hashmoji_v2"
+	],
+	"ガンダムseed": [
+		"BF-17049_Bandai_Namco_Filmworks_SEED_HDRP_Hashmoji"
+	],
+	"ガンダムseed感想": [
+		"BF-17049_Bandai_Namco_Filmworks_SEED_HDRP_Hashmoji"
 	]
 }
