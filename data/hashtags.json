@@ -74788,7 +74788,8 @@
 		"NewYearCelebration_Japan2020_sunrise"
 	],
 	"あけましておめでとう": [
-		"NewYearCelebration_Japan2020_sunrise"
+		"NewYearCelebration_Japan2020_sunrise",
+		"HNY2027CustomLikeInternal"
 	],
 	"あずきあらい": [
 		"RagnaDoll_Azukiarai_2021"
@@ -117369,7 +117370,8 @@
 		"BF-15115_NIKKE_New_Year_2025_26"
 	],
 	"new year": [
-		"HNY2026CustomLike"
+		"HNY2026CustomLike",
+		"HNY2027CustomLikeInternal"
 	],
 	"ビビビ祭": [
 		"BF-15171_20260105_Hashmoji_before",
@@ -121392,5 +121394,20 @@
 	],
 	"荒野行動してる人と繋がりたい": [
 		"BF-17135_NetEase_Knives_Out_GAME_KNIVES_OUT_18ce54wd1zn_2026Hashmoji_1"
+	],
+	"feliz ano novo": [
+		"HNY2027CustomLikeInternal"
+	],
+	"feliz año nuevo": [
+		"HNY2027CustomLikeInternal"
+	],
+	"nye": [
+		"HNY2027CustomLikeInternal"
+	],
+	"よいお年を": [
+		"HNY2027CustomLikeInternal"
+	],
+	"새해 복 많이": [
+		"HNY2027CustomLikeInternal"
 	]
 }

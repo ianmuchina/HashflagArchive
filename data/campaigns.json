@@ -181879,5 +181879,19 @@
 			"荒野東リベコラボ",
 			"荒野行動"
 		]
+	},
+	"HNY2027CustomLikeInternal": {
+		"assetUrl": "https://abs.twimg.com/hashflags/HNY2027CustomLikeInternal/HNY2027CustomLikeInternal.png",
+		"startingTimestampMs": 1798682400000,
+		"endingTimestampMs": 1798876800000,
+		"hashTags": [
+			"feliz ano novo",
+			"feliz año nuevo",
+			"new year",
+			"nye",
+			"あけましておめでとう",
+			"よいお年を",
+			"새해 복 많이"
+		]
 	}
 }
