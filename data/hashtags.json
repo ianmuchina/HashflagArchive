@@ -116063,12 +116063,14 @@
 	"zb1": [
 		"BF-14472_zb1_official_Hashmoji_Hashfetti_during",
 		"BF-14472_zb1_official_Hashmoji_Hashfetti_after_v2",
-		"BF-15874_ZB1-hashmoji"
+		"BF-15874_ZB1-hashmoji",
+		"BF-17097_1231_zb1_official_Hashmoji"
 	],
 	"제로베이스원": [
 		"BF-14472_zb1_official_Hashmoji_Hashfetti_during",
 		"BF-14472_zb1_official_Hashmoji_Hashfetti_after_v2",
-		"BF-15874_ZB1-hashmoji"
+		"BF-15874_ZB1-hashmoji",
+		"BF-17097_1231_zb1_official_Hashmoji"
 	],
 	"finelineshinethehappiness": [
 		"BF-14455_Hashmoji_Launch_for_FinelineTH_on_1_September_2025"
@@ -116081,7 +116083,8 @@
 	],
 	"zerobaseone": [
 		"BF-14472_zb1_official_Hashmoji_Hashfetti_after_v2",
-		"BF-15874_ZB1_CustomLike_hashtag-hashmoji"
+		"BF-15874_ZB1_CustomLike_hashtag-hashmoji",
+		"BF-17097_1231_zb1_official_Hashmoji"
 	],
 	"birdycafeblackyuzu": [
 		"BF-14459_BirdyCafe_Hashmoji"
@@ -121409,5 +121412,11 @@
 	],
 	"새해 복 많이": [
 		"HNY2027CustomLikeInternal"
+	],
+	"finecontrol": [
+		"BF-17097_1231_zb1_official_Hashmoji"
+	],
+	"zerobaseone_irresponsible": [
+		"BF-17097_1231_zb1_official_Hashmoji_2"
 	]
 }

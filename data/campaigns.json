@@ -181893,5 +181893,24 @@
 			"よいお年を",
 			"새해 복 많이"
 		]
+	},
+	"BF-17097_1231_zb1_official_Hashmoji": {
+		"assetUrl": "https://abs.twimg.com/hashflags/BF-17097_1231_zb1_official_Hashmoji/BF-17097_1231_zb1_official_Hashmoji.png",
+		"startingTimestampMs": 1798729200000,
+		"endingTimestampMs": 1801407540000,
+		"hashTags": [
+			"finecontrol",
+			"zb1",
+			"zerobaseone",
+			"제로베이스원"
+		]
+	},
+	"BF-17097_1231_zb1_official_Hashmoji_2": {
+		"assetUrl": "https://abs.twimg.com/hashflags/BF-17097_1231_zb1_official_Hashmoji_2/BF-17097_1231_zb1_official_Hashmoji_2.png",
+		"startingTimestampMs": 1798729200000,
+		"endingTimestampMs": 1801407540000,
+		"hashTags": [
+			"zerobaseone_irresponsible"
+		]
 	}
 }
