@@ -181912,5 +181912,38 @@
 		"hashTags": [
 			"zerobaseone_irresponsible"
 		]
+	},
+	"FaZeUp_2027": {
+		"assetUrl": "https://abs.twimg.com/hashflags/FaZeUp_2027/FaZeUp_2027.png",
+		"startingTimestampMs": 1798790400000,
+		"endingTimestampMs": 1830326400000,
+		"hashTags": [
+			"faze",
+			"fazeup"
+		]
+	},
+	"SmackDown_2027": {
+		"assetUrl": "https://abs.twimg.com/hashflags/SmackDown_2027/SmackDown_2027.png",
+		"startingTimestampMs": 1798790400000,
+		"endingTimestampMs": 1830326400000,
+		"hashTags": [
+			"smackdown"
+		]
+	},
+	"WWENXT_2027": {
+		"assetUrl": "https://abs.twimg.com/hashflags/WWENXT_2027/WWENXT_2027.png",
+		"startingTimestampMs": 1798790400000,
+		"endingTimestampMs": 1830326400000,
+		"hashTags": [
+			"wwenxt"
+		]
+	},
+	"WWERAW_2027": {
+		"assetUrl": "https://abs.twimg.com/hashflags/WWERAW_2027/WWERAW_2027.png",
+		"startingTimestampMs": 1798790400000,
+		"endingTimestampMs": 1830326400000,
+		"hashTags": [
+			"wweraw"
+		]
 	}
 }
